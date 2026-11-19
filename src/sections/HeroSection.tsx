@@ -20,7 +20,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
           <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
           <span className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Prodapt AI & Data</span>
           <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
-          <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium">FDE Cohort (SoftBank / SBOA)</span>
+          <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium">Forward Deployed Engineer (FDE) Track</span>
           <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
           <span className="text-[#616763] dark:text-[#9BA49E]">{profileData.socials.location}</span>
         </div>
@@ -80,7 +80,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
               Forward Deployed AI & Agents
             </h4>
             <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed">
-              FDE immersion with global cohorts (SoftBank / SBOA) · Hands-on with LangGraph multi-agent systems, FAISS, and Presidio PII guardrails.
+              FDE immersion in enterprise AI solution architecture · Hands-on with LangGraph multi-agent systems, FAISS vector search, and Presidio PII guardrails.
             </p>
           </div>
 

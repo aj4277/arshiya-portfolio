@@ -4,10 +4,10 @@ export const profileData: ProfileData = {
   name: 'Arshiya Jaleel',
   headline: 'Software Engineer | Generative AI | Agentic AI | Data Engineering',
   subheadline: 'Building practical software solutions and exploring intelligent applications powered by AI and data workflows.',
-  summary: 'Software Engineer in the AI & Data practice at Prodapt. Forward Deployed Engineer (FDE) trainee collaborating alongside international cohorts (SoftBank / SoftBank–OpenAI venture) in enterprise AI architecture and client discovery.',
+  summary: 'Software Engineer in the AI & Data practice at Prodapt. Forward Deployed Engineer (FDE) trainee focusing on enterprise AI solution architecture, client discovery, and production agentic deployments.',
   aboutText: [
     "I'm Arshiya Jaleel, a Software Engineer with a background in Computer Science and Engineering and a deep focus on Artificial Intelligence and Data Engineering.",
-    "Selected for Prodapt's intensive Forward Deployed Engineer (FDE) program (October – December 2026), I collaborate in an international cohort alongside delegates from SoftBank and the SoftBank–OpenAI venture (SBOA). This immersion bridges deep technical AI solution design with high-impact enterprise client discovery and solution architecture.",
+    "Selected for Prodapt's intensive Forward Deployed Engineer (FDE) program (October – December 2026), I focus on bridging deep technical AI solution design with high-impact enterprise client discovery, requirements decomposition, and solution architecture.",
     "Through my professional contributions and technical capstone projects, I've developed hands-on depth in Python, LangGraph, FastAPI, React, PostgreSQL, and multi-agent systems. I enjoy exploring how Generative AI and intelligent data pipelines can automate complex enterprise operations.",
     "I'm naturally curious, methodical when approaching complex problems, and committed to building reliable, privacy-conscious software solutions. I value active listening, team collaboration, and truly understanding underlying business requirements before committing to code."
   ],

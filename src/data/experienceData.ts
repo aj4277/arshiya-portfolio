@@ -9,13 +9,13 @@ export const experienceData: ExperienceItem[] = [
     period: 'Feb 2026 – Present',
     type: 'Full-time / AI & Data Practice',
     team: 'AI & Data Practice',
-    overview: 'Contributing to enterprise-scale telecom solutions across data engineering, cloud systems, and generative AI agent orchestration. Concurrently selected for Prodapt\'s Forward Deployed Engineer (FDE) cohort alongside SoftBank and the SoftBank–OpenAI venture (SBOA).',
+    overview: 'Contributing to enterprise-scale telecom solutions across data engineering, cloud systems, and generative AI agent orchestration. Concurrently selected for Prodapt\'s Forward Deployed Engineer (FDE) immersion program.',
     contributions: [
       {
-        title: 'Forward Deployed Engineering (FDE) Track — Global Cohort',
-        summary: 'Selected for an intensive 40-day FDE immersion (Oct – Dec 2026), training alongside international delegates from SoftBank and the SoftBank–OpenAI venture (SBOA). Developing capabilities across enterprise problem decomposition, cross-cultural technical consulting, and production Generative AI solution deployments.',
-        skills: ['FDE Architecture', 'Client Problem Discovery', 'Cross-Cultural Consulting', 'Enterprise GenAI', 'Solution Engineering'],
-        safeScopeNotes: 'Collaborative curriculum covering technical solution architecture and executive client engagement with global partners.'
+        title: 'Forward Deployed Engineering (FDE) Track — Enterprise AI',
+        summary: 'Selected for an intensive 40-day FDE immersion (Oct – Dec 2026) within Prodapt. Developing capabilities across enterprise problem decomposition, consultative solution engineering, client discovery, and production Generative AI solution deployments.',
+        skills: ['FDE Architecture', 'Client Problem Discovery', 'Consultative Engineering', 'Enterprise GenAI', 'Solution Design'],
+        safeScopeNotes: 'Collaborative curriculum covering technical solution architecture and executive client engagement.'
       },
       {
         title: 'Privacy & Governance Guardrails in Enterprise GenAI',
