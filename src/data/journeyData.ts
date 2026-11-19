@@ -11,9 +11,9 @@ export const journeyData: JourneyMilestone[] = [
     category: 'career',
     description: 'Working on enterprise AI and data systems. Developing privacy-aware GenAI workflows, Presidio PII masking, and PostgreSQL database architectures.',
     highlights: [
-      'Engineered pre-LLM PII detection and automated masking using Microsoft Presidio',
-      'Managed PostgreSQL database schemas and automated Python data loading pipelines',
-      'Supported full-stack React data dashboard integrations'
+      'Honored with Prodapt "Rising Rookie of the Month" (September 2026) for enterprise delivery in AI & Data',
+      'Engineered pre-LLM PII detection and automated masking pipelines using Microsoft Presidio',
+      'Managed PostgreSQL database schemas and automated Python data loading workflows'
     ]
   },
   {
@@ -26,9 +26,9 @@ export const journeyData: JourneyMilestone[] = [
     category: 'career',
     description: 'Intensive engineering immersion in Cloud Computing (AWS), Data Engineering, and Generative AI multi-agent architectures.',
     highlights: [
-      'Independently architected the AI-Powered HR Recruitment Assistant capstone',
-      'Implemented an 8-stage LangGraph workflow and FAISS vector retrieval',
-      'Awarded Prodapt Rising Rookie recognition'
+      'Independently architected the AI-Powered Multi-Agent HR Recruitment Assistant capstone',
+      'Implemented an 8-stage LangGraph workflow and FAISS vector retrieval across 2,400+ resumes',
+      'Integrated Scikit-learn predictive modeling and Gemini LLM synthesis'
     ]
   },
   {
@@ -39,10 +39,10 @@ export const journeyData: JourneyMilestone[] = [
     location: 'Chennai, Tamil Nadu, India',
     badge: 'CGPA: 8.99 / 10',
     category: 'education',
-    description: 'Graduated with Distinction in CSE with Internet of Things specialization. Awarded the prestigious Government of India SPDC Scholarship.',
+    description: 'Graduated with Distinction in CSE with Internet of Things specialization. Awarded the competitive Government of India SPDC Scholarship covering up to 80% tuition fees.',
     highlights: [
-      'SPDC Scholarship: Scholarship Programme for Diaspora Children (Ministry of External Affairs, Govt of India)',
-      'Community Connect: Volunteered teaching Computer Science to Class 9 students at Kumari Matriculation School',
+      'SPDC Scholarship: Prestigious grant awarded by the Ministry of External Affairs (Govt. of India) for Indian diaspora students, covering 80% tuition fees based on sustained top-tier academic records',
+      'Community Connect: Volunteered teaching Computer Science fundamentals to Class 9 students at Kumari Matriculation School',
       'Coursework: Data Structures, Algorithms, Database Systems, IoT, Machine Learning, Cloud Foundations'
     ]
   },
@@ -54,11 +54,11 @@ export const journeyData: JourneyMilestone[] = [
     location: 'Jubail, Saudi Arabia',
     badge: 'Class 10 & 12',
     category: 'education',
-    description: 'Completed foundational schooling in the Computer Science stream (10th in 2020, 12th in 2022) with a rich record in leadership and public speaking.',
+    description: 'Completed foundational schooling in Saudi Arabia in the Computer Science stream (10th in 2020, 12th in 2022) with consistent academic honors leading to national scholarship qualification.',
     highlights: [
+      'Consistent academic distinction across schooling, earning nomination and selection for the GOI SPDC diaspora scholarship',
       'Champion Evaluator, Toastmasters International Saudi Arabia (2017) at age 13',
-      'Member of the School Editorial Board curating student publications',
-      'Active participant in regional elocution and literary forums'
+      'Curated and reviewed student literary work as a School Editorial Board member'
     ]
   }
 ];

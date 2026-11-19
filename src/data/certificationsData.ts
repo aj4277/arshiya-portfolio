@@ -87,19 +87,19 @@ export const certificationsData: CertificationItem[] = [
 export const awardsData: AwardItem[] = [
   {
     id: 'rising-rookie',
-    title: 'Rising Rookie Award',
-    organization: 'Prodapt',
-    year: '2026',
-    description: 'Recognized for swift onboarding, technical diligence in AI & Data initiatives, and successful execution of the LangGraph recruitment capstone.',
-    badge: 'Enterprise Recognition'
+    title: 'Rising Rookie of the Month',
+    organization: 'Prodapt (AI & Data Practice)',
+    year: 'September 2026',
+    description: 'Awarded Rising Rookie of the Month during full-time engineering tenure for high-velocity delivery, technical diligence in generative AI workflows, and enterprise database integrations.',
+    badge: 'Full-Time Recognition'
   },
   {
     id: 'spdc-scholarship',
-    title: 'SPDC Scholarship Awardee',
-    organization: 'Ministry of External Affairs, Government of India',
+    title: 'SPDC Merit Scholarship (Government of India)',
+    organization: 'Ministry of External Affairs (MEA), Govt. of India',
     year: '2022 – 2026',
-    description: 'Selected for the prestigious Scholarship Programme for Diaspora Children (SPDC), funding undergraduate studies in Computer Science & Engineering.',
-    badge: 'Merit Scholarship'
+    description: 'Selected for the prestigious Scholarship Programme for Diaspora Children (SPDC), funding up to 80% undergraduate tuition at SRM IST. Awarded based on sustained top-tier academic scores across school grade reports for Indian diaspora students.',
+    badge: '80% Tuition Grant'
   },
   {
     id: 'toastmasters-champion',
