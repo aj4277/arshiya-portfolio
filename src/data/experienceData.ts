@@ -3,14 +3,20 @@ import type { ExperienceItem } from '../types/portfolio';
 export const experienceData: ExperienceItem[] = [
   {
     id: 'prodapt-ai-data',
-    role: 'Software Engineer / AI Intern',
+    role: 'Software Engineer / Forward Deployed Engineer (FDE) Trainee',
     company: 'Prodapt',
     location: 'Chennai, Tamil Nadu, India',
     period: 'Feb 2026 – Present',
-    type: 'Full-time / AI Practice',
+    type: 'Full-time / AI & Data Practice',
     team: 'AI & Data Practice',
-    overview: 'Contributing to enterprise-scale telecom solutions across data engineering, cloud systems, and generative AI agent orchestration. Developing reliable backend workflows and privacy-conscious AI integrations.',
+    overview: 'Contributing to enterprise-scale telecom solutions across data engineering, cloud systems, and generative AI agent orchestration. Concurrently selected for Prodapt\'s Forward Deployed Engineer (FDE) cohort alongside SoftBank and the SoftBank–OpenAI venture (SBOA).',
     contributions: [
+      {
+        title: 'Forward Deployed Engineering (FDE) Track — Global Cohort',
+        summary: 'Selected for an intensive 40-day FDE immersion (Oct – Dec 2026), training alongside international delegates from SoftBank and the SoftBank–OpenAI venture (SBOA). Developing capabilities across enterprise problem decomposition, cross-cultural technical consulting, and production Generative AI solution deployments.',
+        skills: ['FDE Architecture', 'Client Problem Discovery', 'Cross-Cultural Consulting', 'Enterprise GenAI', 'Solution Engineering'],
+        safeScopeNotes: 'Collaborative curriculum covering technical solution architecture and executive client engagement with global partners.'
+      },
       {
         title: 'Privacy & Governance Guardrails in Enterprise GenAI',
         summary: 'Engineered a privacy-centric layer for enterprise LLM integrations. Implemented Microsoft Presidio-based scripts to detect personally identifiable information (PII), highlight sensitive entities, and enforce automated masking before payloads are dispatched to language models.',

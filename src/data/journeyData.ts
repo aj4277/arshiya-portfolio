@@ -2,6 +2,21 @@ import type { JourneyMilestone } from '../types/portfolio';
 
 export const journeyData: JourneyMilestone[] = [
   {
+    id: 'fde-program',
+    period: 'Oct 2026 – Dec 2026',
+    title: 'Forward Deployed Engineer (FDE) Immersion Program',
+    institution: 'Prodapt & Global Partners (SoftBank / SBOA)',
+    location: 'Chennai, India',
+    badge: 'Global AI Cohort',
+    category: 'career',
+    description: 'Selected for an intensive 40-day Forward Deployed Engineer (FDE) training cohort alongside international engineers from SoftBank and the SoftBank–OpenAI venture (SBOA).',
+    highlights: [
+      'Bridging production Generative AI architecture with client-facing discovery, problem decomposition, and solution consulting',
+      'Cross-cultural collaboration with global delegates from SoftBank and the SoftBank–OpenAI ecosystem',
+      'Comprehensive curriculum encompassing enterprise solution architecture, executive communication, and high-stakes deployment'
+    ]
+  },
+  {
     id: 'prodapt-swe',
     period: 'July 2026 – Present',
     title: 'Software Engineer — AI & Data Practice',

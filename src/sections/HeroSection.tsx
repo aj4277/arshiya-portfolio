@@ -16,9 +16,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Status pill */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs mb-6">
-          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Prodapt AI & Data Practice</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs mb-6 flex-wrap">
+          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+          <span className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Prodapt AI & Data</span>
+          <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
+          <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium">FDE Cohort (SoftBank / SBOA)</span>
           <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
           <span className="text-[#616763] dark:text-[#9BA49E]">{profileData.socials.location}</span>
         </div>
@@ -75,10 +77,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
               <span className="text-xs uppercase tracking-wider font-semibold">Specialization</span>
             </div>
             <h4 className="font-semibold text-base text-[#191C1B] dark:text-[#F4F3ED] mb-1 group-hover:text-[#4E6B56] dark:group-hover:text-[#82A88D] transition-colors">
-              Multi-Agent & GenAI Systems
+              Forward Deployed AI & Agents
             </h4>
             <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed">
-              Hands-on engineering with LangGraph state graphs, FAISS vector retrieval, RAG, and Microsoft Presidio PII masking.
+              FDE immersion with global cohorts (SoftBank / SBOA) · Hands-on with LangGraph multi-agent systems, FAISS, and Presidio PII guardrails.
             </p>
           </div>
 
