@@ -30,7 +30,7 @@ export const CertificationsSection: React.FC = () => {
                 href={cert.credentialUrl || 'https://www.linkedin.com/in/arshiya-jaleel-0b2570251/'}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white rounded-xl p-5 border border-[#E8E5DD] shadow-2xs hover:border-[#4E6B56] hover:shadow-xs transition-all flex flex-col justify-between group cursor-pointer"
+                className="card-pop-subtle bg-white rounded-xl p-5 border border-[#E8E5DD] shadow-2xs flex flex-col justify-between group cursor-pointer"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2">
@@ -69,7 +69,7 @@ export const CertificationsSection: React.FC = () => {
             {awardsData.map((award: AwardItem) => (
               <div
                 key={award.id}
-                className="bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-all flex flex-col justify-between"
+                className="card-pop-subtle bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs flex flex-col justify-between group cursor-pointer"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">

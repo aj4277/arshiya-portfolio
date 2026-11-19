@@ -74,7 +74,7 @@ export const ExperienceSection: React.FC = () => {
               {currentExp.contributions.map((contribution: ExperienceContribution, idx: number) => (
                 <div
                   key={idx}
-                  className="bg-[#FAF9F5] rounded-xl p-5 border border-[#E8E5DD] hover:border-[#C8D8CC] transition-all flex flex-col justify-between"
+                  className="card-pop-subtle bg-[#FAF9F5] rounded-xl p-5 border border-[#E8E5DD] flex flex-col justify-between group cursor-pointer"
                 >
                   <div>
                     <div className="p-2.5 rounded-lg bg-white border border-[#E8E5DD] w-fit mb-3">

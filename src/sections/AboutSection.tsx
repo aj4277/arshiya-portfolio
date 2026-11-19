@@ -43,7 +43,7 @@ export const AboutSection: React.FC = () => {
                 {profileData.strengths.map((item: { title: string; description: string }, idx: number) => (
                   <div
                     key={idx}
-                    className="p-4 rounded-xl bg-white border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-all"
+                    className="card-pop-subtle p-4 rounded-xl bg-white border border-[#E8E5DD] shadow-2xs"
                   >
                     <div className="flex items-center gap-2 mb-1.5 text-[#4E6B56]">
                       <Check className="w-4 h-4 shrink-0 font-bold" />
@@ -62,7 +62,7 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-5 space-y-6">
             
             {/* Quick Profile Card */}
-            <div className="bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-xs">
+            <div className="card-pop-subtle bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-xs">
               <h4 className="editorial-serif text-xl font-medium text-[#191C1B] mb-4">
                 Quick Profile
               </h4>

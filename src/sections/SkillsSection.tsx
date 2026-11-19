@@ -53,7 +53,7 @@ export const SkillsSection: React.FC = () => {
           {skillsData.map((category: SkillCategory) => (
             <div
               key={category.title}
-              className="bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-all flex flex-col justify-between"
+              className="card-pop-subtle bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs flex flex-col justify-between group cursor-pointer"
             >
               <div>
                 <div className="flex items-center gap-3 mb-3">

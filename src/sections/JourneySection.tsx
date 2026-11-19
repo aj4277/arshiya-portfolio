@@ -84,7 +84,7 @@ export const JourneySection: React.FC = () => {
                 </div>
 
                 {/* Card Container */}
-                <div className="bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-all">
+                <div className="card-pop-subtle bg-white rounded-xl p-6 border border-[#E8E5DD] shadow-2xs">
                   
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                     <span className="code-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-[#FAF9F5] border border-[#E8E5DD] text-[#4E6B56]">

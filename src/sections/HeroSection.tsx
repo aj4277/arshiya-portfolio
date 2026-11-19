@@ -69,12 +69,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
         {/* 3 Metric/Trait Summary Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-[#E8E5DD]">
           
-          <div className="bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-colors">
+          <div className="card-pop bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs cursor-pointer group">
             <div className="flex items-center gap-2 text-[#4E6B56] mb-2">
-              <Layers className="w-4 h-4" />
+              <Layers className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" />
               <span className="text-xs uppercase tracking-wider font-semibold">Specialization</span>
             </div>
-            <h4 className="font-semibold text-base text-[#191C1B] mb-1">
+            <h4 className="font-semibold text-base text-[#191C1B] mb-1 group-hover:text-[#4E6B56] transition-colors">
               Multi-Agent & GenAI Systems
             </h4>
             <p className="text-xs text-[#616763] leading-relaxed">
@@ -82,12 +82,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
             </p>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-colors">
+          <div className="card-pop bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs cursor-pointer group">
             <div className="flex items-center gap-2 text-[#4E6B56] mb-2">
-              <BookOpen className="w-4 h-4" />
+              <BookOpen className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" />
               <span className="text-xs uppercase tracking-wider font-semibold">Academic Foundation</span>
             </div>
-            <h4 className="font-semibold text-base text-[#191C1B] mb-1">
+            <h4 className="font-semibold text-base text-[#191C1B] mb-1 group-hover:text-[#4E6B56] transition-colors">
               B.Tech CSE (IoT) · 8.99 CGPA
             </h4>
             <p className="text-xs text-[#616763] leading-relaxed">
@@ -95,12 +95,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
             </p>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs hover:border-[#C8D8CC] transition-colors">
+          <div className="card-pop bg-white p-5 rounded-xl border border-[#E8E5DD] shadow-2xs cursor-pointer group">
             <div className="flex items-center gap-2 text-[#4E6B56] mb-2">
-              <Award className="w-4 h-4" />
+              <Award className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" />
               <span className="text-xs uppercase tracking-wider font-semibold">Credentials</span>
             </div>
-            <h4 className="font-semibold text-base text-[#191C1B] mb-1">
+            <h4 className="font-semibold text-base text-[#191C1B] mb-1 group-hover:text-[#4E6B56] transition-colors">
               9+ Verified Certifications
             </h4>
             <p className="text-xs text-[#616763] leading-relaxed">

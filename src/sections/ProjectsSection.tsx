@@ -70,7 +70,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
               return (
                 <div
                   key={project.id}
-                  className="bg-white rounded-2xl border-2 border-[#C8D8CC] p-6 sm:p-8 shadow-xs relative overflow-hidden group hover:border-[#4E6B56] transition-all"
+                  className="card-pop bg-white rounded-2xl border-2 border-[#C8D8CC] p-6 sm:p-8 shadow-xs relative overflow-hidden group hover:border-[#4E6B56]"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                     <div className="flex items-center gap-2">
@@ -145,7 +145,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
             return (
               <div
                 key={project.id}
-                className="bg-white rounded-xl border border-[#E8E5DD] p-6 sm:p-7 shadow-2xs hover:border-[#C8D8CC] transition-all flex flex-col justify-between"
+                className="card-pop bg-white rounded-xl border border-[#E8E5DD] p-6 sm:p-7 shadow-2xs flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
