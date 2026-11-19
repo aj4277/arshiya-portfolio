@@ -1,0 +1,35 @@
+import type { ExperienceItem } from '../types/portfolio';
+
+export const experienceData: ExperienceItem[] = [
+  {
+    id: 'prodapt-ai-data',
+    role: 'Software Engineer / AI Intern',
+    company: 'Prodapt',
+    location: 'Chennai, Tamil Nadu, India',
+    period: 'Feb 2026 – Present',
+    type: 'Full-time / AI Practice',
+    team: 'AI & Data Practice',
+    overview: 'Contributing to enterprise-scale telecom solutions across data engineering, cloud systems, and generative AI agent orchestration. Developing reliable backend workflows and privacy-conscious AI integrations.',
+    contributions: [
+      {
+        title: 'Privacy & Governance Guardrails in Enterprise GenAI',
+        summary: 'Engineered a privacy-centric layer for enterprise LLM integrations. Implemented Microsoft Presidio-based scripts to detect personally identifiable information (PII), highlight sensitive entities, and enforce automated masking before payloads are dispatched to language models.',
+        skills: ['Python', 'Microsoft Presidio', 'PII Detection', 'Data Masking', 'GenAI Security', 'LLM Guardrails'],
+        safeScopeNotes: 'Generic architectural description. Proprietary prompts, internal schema names, and company data are strictly protected.'
+      },
+      {
+        title: 'Database Operations & Operations Dashboard Support',
+        summary: 'Architected and maintained PostgreSQL database schemas for an enterprise analytics dashboard. Wrote automated Python ETL scripts to ingest, normalize, and validate Excel-based datasets into structured schemas, ensuring data integrity for downstream visualization.',
+        skills: ['PostgreSQL', 'Python Scripting', 'ETL Data Loading', 'Schema Formulation', 'React Integration'],
+        safeScopeNotes: 'Internal database credentials, operational metric values, and company dashboard designs are strictly omitted.'
+      },
+      {
+        title: 'Workflow Automation & Cloud Data Pipelines',
+        summary: 'Built and orchestrated data pipelines and automated shell routines on AWS cloud infrastructure, facilitating efficient data transformation and supporting AI agent systems for operational business intelligence.',
+        skills: ['AWS', 'Data Pipelines', 'Shell Scripting', 'Workflow Automation', 'Business Intelligence'],
+        safeScopeNotes: 'Infrastructure architecture and deployment configurations adhere to enterprise security policies.'
+      }
+    ],
+    confidentialityNote: 'All project descriptions are published in compliance with enterprise confidentiality guidelines. Proprietary project titles, client data, and internal schemas are intentionally represented as generic architectural implementations.'
+  }
+];
