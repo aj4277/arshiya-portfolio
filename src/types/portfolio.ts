@@ -3,7 +3,6 @@ export interface SocialLinks {
   linkedin: string;
   github: string;
   resumeUrl: string;
-  phone?: string;
   location: string;
 }
 

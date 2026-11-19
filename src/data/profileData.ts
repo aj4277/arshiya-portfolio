@@ -51,7 +51,6 @@ export const profileData: ProfileData = {
     linkedin: 'https://www.linkedin.com/in/arshiya-jaleel-0b2570251/',
     github: 'https://github.com/aj4277',
     resumeUrl: '/resume/Arshiya_Jaleel_Resume.pdf',
-    phone: '+91 7418068837',
     location: 'Chennai, Tamil Nadu, India'
   }
 };
