@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Mail, ShieldCheck } from 'lucide-react';
+import { ArrowUp, Mail } from 'lucide-react';
 import { LinkedInIcon, GitHubIcon } from '../ui/Icons';
 import { profileData } from '../../data/profileData';
 
@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
               {profileData.headline}
             </p>
             <p className="text-xs text-[#828884] dark:text-[#737D76] max-w-md">
-              Focusing on multi-agent architectures, privacy-aware GenAI systems, and robust data engineering.
+              Focusing on multi-agent architectures, enterprise GenAI systems, and robust data engineering.
             </p>
           </div>
 
@@ -83,30 +83,19 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Confidentiality notice */}
-        <div className="py-6 flex items-start gap-2.5 text-xs text-[#828884] dark:text-[#737D76] border-b border-[#E8E5DD] dark:border-[#2E3631]">
-          <ShieldCheck className="w-4 h-4 text-[#4E6B56] dark:text-[#6B8E75] shrink-0 mt-0.5" />
-          <span>
-            <strong>Confidentiality Notice:</strong> Enterprise project descriptions are published using generic architectural representations in adherence to non-disclosure and privacy standards. Internal project names, proprietary prompts, database schemas, and client datasets are omitted.
-          </span>
-        </div>
-
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#828884] dark:text-[#737D76]">
           <p>© {new Date().getFullYear()} Arshiya Jaleel. All rights reserved.</p>
           
-          <div className="flex items-center gap-4">
-            <span className="code-mono">Built with React, TypeScript & Tailwind CSS</span>
-            <button
-              type="button"
-              onClick={scrollToTop}
-              className="inline-flex items-center gap-1 text-[#191C1B] dark:text-[#F4F3ED] hover:text-[#4E6B56] dark:hover:text-[#6B8E75] p-1.5 rounded hover:bg-[#F5F3EC] dark:hover:bg-[#1B1E1C] transition-colors cursor-pointer"
-              aria-label="Back to top"
-            >
-              <span>Back to top</span>
-              <ArrowUp className="w-3.5 h-3.5" />
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={scrollToTop}
+            className="inline-flex items-center gap-1 text-[#191C1B] dark:text-[#F4F3ED] hover:text-[#4E6B56] dark:hover:text-[#6B8E75] p-1.5 rounded hover:bg-[#F5F3EC] dark:hover:bg-[#1B1E1C] transition-colors cursor-pointer"
+            aria-label="Back to top"
+          >
+            <span>Back to top</span>
+            <ArrowUp className="w-3.5 h-3.5" />
+          </button>
         </div>
 
       </div>

@@ -54,7 +54,7 @@ export interface ExperienceItem {
   team: string;
   overview: string;
   contributions: ExperienceContribution[];
-  confidentialityNote: string;
+  confidentialityNote?: string;
 }
 
 export interface WorkflowStage {

@@ -2,7 +2,7 @@ import React from 'react';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { experienceData } from '../data/experienceData';
 import type { ExperienceContribution } from '../types/portfolio';
-import { ShieldCheck, Database, Lock, Cpu, Cloud, Check } from 'lucide-react';
+import { Database, Lock, Cpu, Cloud } from 'lucide-react';
 
 interface ExperienceSectionProps {
   isActive?: boolean;
@@ -112,25 +112,9 @@ export const ExperienceSection: React.FC<ExperienceSectionProps> = ({ isActive =
                         </span>
                       ))}
                     </div>
-
-                    {contribution.safeScopeNotes && (
-                      <p className="text-[11px] text-[#828884] dark:text-[#737D76] italic mt-3 flex items-start gap-1">
-                        <Check className="w-3 h-3 text-[#4E6B56] dark:text-[#6B8E75] shrink-0 mt-0.5" />
-                        <span>{contribution.safeScopeNotes}</span>
-                      </p>
-                    )}
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-
-          {/* Confidentiality Callout */}
-          <div className="mt-8 p-4 rounded-xl bg-[#FAF9F5] dark:bg-[#161917] border border-[#E8E5DD] dark:border-[#2E3631] flex items-start gap-3 text-xs text-[#616763] dark:text-[#9BA49E]">
-            <ShieldCheck className="w-4 h-4 text-[#4E6B56] dark:text-[#6B8E75] shrink-0 mt-0.5" />
-            <div>
-              <strong className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Compliance & Non-Disclosure Notice:</strong>{' '}
-              {currentExp.confidentialityNote}
             </div>
           </div>
 
