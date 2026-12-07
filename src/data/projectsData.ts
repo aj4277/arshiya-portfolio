@@ -2,12 +2,60 @@ import type { ProjectItem } from '../types/portfolio';
 
 export const projectsData: ProjectItem[] = [
   {
+    id: 'data-engineering-assistant',
+    title: 'Data Engineering Assistant (DEA)',
+    tagline: 'PII detection, interface flagging, and automated masking for privacy-aware AI workflows.',
+    category: 'professional',
+    categoryLabel: 'Professional Project',
+    period: '2026',
+    featured: false,
+    technologies: [
+      'Python',
+      'Microsoft Presidio',
+      'PII Detection',
+      'Data Masking',
+      'Generative AI'
+    ],
+    summary: 'An AI-oriented data engineering accelerator designed to simplify repetitive data engineering workflows through Generative AI capabilities.',
+    bullets: [
+      'Implemented PII detection using Microsoft Presidio within the PII & Governance tab.',
+      'Integrated detection results into the interface to identify and flag sensitive information.',
+      'Implemented masking before information was sent to the LLM.',
+      'Supported privacy-conscious AI interactions through sensitive-data protection.'
+    ]
+  },
+  {
+    id: 'revenue-operations-dashboard',
+    title: 'Revenue & Operations Dashboard',
+    tagline: 'PostgreSQL schema management and Excel dataset loading for enterprise operational visibility.',
+    category: 'professional',
+    categoryLabel: 'Professional Project',
+    period: '2026',
+    featured: false,
+    technologies: [
+      'Python',
+      'PostgreSQL',
+      'SQL',
+      'DBeaver',
+      'FastAPI',
+      'React',
+      'TypeScript'
+    ],
+    summary: 'An enterprise dashboard designed to centralise revenue and operational metrics, supporting business visibility and data-driven decision-making.',
+    bullets: [
+      'Worked primarily on PostgreSQL database operations using DBeaver.',
+      'Uploaded Excel-based datasets and wrote Python scripts to create tables across multiple database schemas.',
+      'Supported data organisation for financial and operational dashboard requirements.',
+      'Contributed to limited frontend activities.'
+    ]
+  },
+  {
     id: 'hr-recruitment-assistant',
-    title: 'AI-Powered Multi-Agent HR Recruitment Assistant',
-    tagline: '8-stage LangGraph workflow for semantic resume retrieval, fit scoring, and candidate shortlisting across 2,400+ resumes.',
-    category: 'ai-agents',
-    categoryLabel: 'Multi-Agent AI & RAG',
-    period: 'June 2026',
+    title: 'AI-Powered HR Recruitment Assistant',
+    tagline: 'Eight-stage LangGraph workflow for semantic resume retrieval, skill matching, fit scoring, and candidate shortlisting.',
+    category: 'individual',
+    categoryLabel: 'Individual Training Capstone',
+    period: 'Feb – June 2026',
     featured: true,
     technologies: [
       'LangGraph',
@@ -18,101 +66,103 @@ export const projectsData: ProjectItem[] = [
       'FastAPI',
       'React',
       'TypeScript',
-      'Scikit-Learn',
+      'Scikit-learn',
       'MySQL'
     ],
-    summary: 'An autonomous, multi-agent recruitment intelligence platform that transforms raw resume screening into an auditable, multi-stage evaluation pipeline. Combines semantic vector search, deterministic skill gap analysis, and Gemini-powered synthesis.',
+    summary: 'An AI-powered recruitment assistant designed to automate resume screening, candidate retrieval, skill matching, fit scoring, and candidate shortlisting through a multi-stage agentic workflow.',
     bullets: [
-      'Developed an AI-powered recruitment platform leveraging RAG, FAISS vector search, and LangGraph multi-agent workflows to retrieve, evaluate, and rank candidates from 2,400+ resumes.',
-      'Built a full-stack solution with FastAPI and React, implementing candidate fit scoring, resume summarization, hiring recommendations, and analytics dashboards.'
+      'Independently developed an eight-stage agentic workflow using LangGraph and Gemini 2.5 Flash.',
+      'Integrated FAISS semantic search and Sentence Transformers for contextual resume retrieval and job requirement matching.',
+      'Implemented candidate evaluation, fit scoring, interview readiness, and recommendations.',
+      'Developed the application using React, TypeScript, FastAPI, and MySQL, with a Random Forest hiring prediction model.'
     ],
     caseStudy: {
-      overview: 'Conceived and independently engineered as a comprehensive capstone project, this application tackles the cognitive overhead of manual resume screening across large applicant pools (tested against 2,400+ candidate profiles). It orchestrates a linear 8-stage state graph where specialized agent nodes extract requirements, execute vector retrieval, evaluate skill depth, compute fit scores, and synthesize structured summaries.',
-      problemStatement: 'Recruiters sorting through thousands of applicants face significant time bottlenecks and keyword mismatches. Traditional boolean search fails to recognize semantic equivalencies (e.g., "PyTorch" vs "Deep Learning"), while single-shot LLM prompts hallucinate scoring criteria and lack auditability. The solution was to design an 8-stage deterministic state graph where each evaluation phase has transparent intermediate outputs and rule-based fallbacks.',
-      architectureNotes: 'Built on a decoupled full-stack architecture: React/TypeScript on the frontend with interactive score dashboards and agent trace visualizers; FastAPI on the backend handling asynchronous LangGraph execution; FAISS indexing embeddings produced by SentenceTransformers (all-MiniLM-L6-v2); and MySQL storing applicant metadata, interview schedules, and audit trails.',
+      overview: 'Independently developed during foundational technical training (February – June 2026), this application assists HR workflows by organising resume screening and candidate shortlisting. It combines semantic candidate retrieval, an eight-stage LangGraph state workflow, Gemini-generated structured summaries, and a Random Forest prediction component.',
+      problemStatement: 'Manual resume screening involves repetitive review of candidate profiles against job requirements. Keyword-only filtering can miss semantically related skills, while unstructured single-prompt LLM summaries lack transparency. Designing a deterministic eight-stage state graph provides structured intermediate outputs, skill breakdowns, and fallback resilience.',
+      architectureNotes: 'Built with a React and TypeScript frontend, a FastAPI backend orchestrating the LangGraph TypedDict state machine, Sentence Transformers (all-MiniLM-L6-v2) with FAISS for semantic vector retrieval, and MySQL via SQLAlchemy for persisting job openings, candidate matches, interview schedules, and pipeline tracking.',
       workflowStages: [
         {
           step: 1,
           name: 'Requirement Extraction',
-          summary: 'Normalizes job title, required technical skills, and educational qualifications into an AgentState TypedDict schema.',
-          techOrMethod: 'Regex & Schema Normalization',
-          details: 'Transforms unstructured job descriptions into structured search vectors and explicit skill constraint arrays.'
+          summary: 'Normalises job title, required technical skills, and educational qualifications into a shared AgentState TypedDict.',
+          techOrMethod: 'Schema Normalisation',
+          details: 'Transforms job descriptions into structured query inputs and explicit skill criteria for downstream stages.'
         },
         {
           step: 2,
-          name: 'Semantic Candidate Retrieval',
-          summary: 'Executes high-density semantic search across pre-computed vector indices to shortlist top candidates.',
+          name: 'Candidate Retrieval',
+          summary: 'Creates an embedding-based query and uses FAISS semantic search to retrieve relevant candidate profiles.',
           techOrMethod: 'FAISS + all-MiniLM-L6-v2',
-          details: 'Performs vector similarity search over 2,400+ resumes, applying initial domain filters and similarity thresholds.'
+          details: 'Applies semantic similarity retrieval along with domain and relevance filtering.'
         },
         {
           step: 3,
-          name: 'Skill Gap Evaluation',
-          summary: 'Computes matched, missing, and bonus adjacent technical competencies for each candidate profile.',
-          techOrMethod: 'Deterministic Skill Taxonomy Matching',
-          details: 'Separates exact matches from related competencies, producing transparent percentage match breakdowns.'
+          name: 'Skill Evaluation',
+          summary: 'Identifies matched, missing, and additional skills for each retrieved candidate profile.',
+          techOrMethod: 'Skill Alignment Logic',
+          details: 'Computes structured skill-match breakdowns to make strengths and gaps transparent.'
         },
         {
           step: 4,
-          name: 'Multi-Factor Fit Scoring',
-          summary: 'Synthesizes semantic relevance, skill overlap, years of experience, and educational alignment into a composite score.',
-          techOrMethod: 'Weighted Scoring Engine',
-          details: 'Balances semantic cosine similarity with concrete qualification weights to prevent keyword stuffing bias.'
+          name: 'Fit Scoring',
+          summary: 'Combines semantic relevance, skills alignment, experience, and education into an overall candidate fit score.',
+          techOrMethod: 'Composite Scoring Logic',
+          details: 'Weights multiple evaluation criteria to provide a structured comparison across candidates.'
         },
         {
           step: 5,
-          name: 'Interview Readiness Assessment',
-          summary: 'Validates candidate profile against mandatory role prerequisites to assess interview viability.',
-          techOrMethod: 'Prerequisite Logic Rules',
-          details: 'Flags critical qualification gaps before presenting candidates to hiring managers.'
+          name: 'Interview Readiness',
+          summary: 'Evaluates experience, skills, education, and critical-skill alignment to assess interview readiness.',
+          techOrMethod: 'Readiness Checks',
+          details: 'Highlights whether key role prerequisites are met before shortlisting.'
         },
         {
           step: 6,
-          name: 'Recommendation Tiering',
-          summary: 'Classifies evaluated candidates into actionable decision brackets.',
-          techOrMethod: 'Threshold Tiering (Strongly Recommend → Reject)',
-          details: 'Creates clear recommendation buckets to assist recruiters in fast-tracking high-conviction profiles.'
+          name: 'Recommendation',
+          summary: 'Assigns recommendation tiers such as Strongly Recommend, Recommend, Consider, and Reject.',
+          techOrMethod: 'Tiered Classification',
+          details: 'Organises candidates into actionable shortlisting buckets for recruiter review.'
         },
         {
           step: 7,
-          name: 'Structured Resume Summary',
-          summary: 'Generates concise, bulleted candidate executive summaries highlighting strengths, growth areas, and alignment.',
-          techOrMethod: 'Google Gemini 2.5 Flash (with 1.5 Fallback)',
-          details: 'Uses prompt templates with strict schema outputs. Includes an offline rule-based fallback summary for resilience.'
+          name: 'Resume Summary',
+          summary: 'Uses Gemini 2.5 Flash to generate structured candidate summaries covering strengths, weaknesses, expertise, and suitability.',
+          techOrMethod: 'Google Gemini 2.5 Flash (with Fallback)',
+          details: 'Includes fallback handling (Gemini 1.5 Flash and rule-based offline summary) for reliability.'
         },
         {
           step: 8,
-          name: 'Supervisor & Ranking Node',
-          summary: 'Sorts final candidate state graph by composite score and selects the top-N candidates for recruiter review.',
-          techOrMethod: 'LangGraph State Supervisor',
-          details: 'Compiles agent execution traces and persists evaluated pipelines into MySQL for human recruiter review.'
+          name: 'Supervisor',
+          summary: 'Sorts evaluated candidates by fit score and selects the top N candidates for the shortlist.',
+          techOrMethod: 'LangGraph Supervisor Node',
+          details: 'Finalises the workflow state and persists trace logs and candidate rankings in MySQL.'
         }
       ],
       mlComponent: {
         model: 'Scikit-learn RandomForestClassifier (100 Trees, Max Depth 12)',
-        description: 'Trained on historical candidate feature sets (years of experience, normalized skill match ratios, degree alignment) to generate a supplemental predictive fit index.',
-        disclaimer: 'Responsible AI Note: The machine learning predictions function strictly as experimental decision-support signals. All hiring decisions remain under human authority to ensure fair, transparent, and ethical recruiting practices.'
+        description: 'Integrated a Random Forest classification component as part of the recruitment application\'s prediction functionality alongside the multi-stage LangGraph evaluation.',
+        disclaimer: 'Responsible AI Note: Model predictions are experimental decision-support signals only and must not independently determine hiring decisions. Final candidate evaluation and hiring decisions remain entirely with human reviewers.'
       },
       keyCapabilities: [
-        'Agent trace logging with stage-by-stage state inspection',
-        'Natural-language chatbot allowing HR to ask contextual questions about candidate resumes',
-        'Interactive candidate profile inspector with matched/missing skill visualizer',
-        'Interview scheduling and structured feedback recording module',
-        'Full candidate pipeline tracking and immutable audit history'
+        'Job opening creation and structured requirement storage',
+        'Candidate matching, shortlisting, and profile inspection',
+        'Score breakdown, agent trace logs, and stage history',
+        'Interview scheduling, feedback recording, and pipeline tracking',
+        'Natural-language chatbot for questions about candidates and jobs'
       ],
       learnings: [
-        'Stateful agent graphs (LangGraph) provide significantly higher auditability and reliability compared to monolithic prompt chains.',
-        'Hybrid evaluation (combining deterministic skill matrices with semantic FAISS retrieval) prevents semantic hallucinations.',
-        'Designing graceful fallbacks (e.g. Gemini 2.5 Flash → 1.5 Flash → rule-based generator) is critical for enterprise reliability.'
+        'Structuring multi-step evaluations as a stateful LangGraph pipeline improves clarity and stage-by-stage traceability.',
+        'Combining semantic FAISS retrieval with explicit skill matching helps surface relevant candidates while keeping gaps visible.',
+        'Building fallback paths around LLM calls keeps the application resilient when external API responses vary.'
       ]
     }
   },
   {
     id: 'telecom-multi-agent',
     title: 'Telecom Multi-Agent Customer Support & Billing Assistant',
-    tagline: 'CrewAI multi-agent orchestration for telecom billing resolution and network analytics with Apache Airflow tracing.',
-    category: 'ai-agents',
-    categoryLabel: 'Multi-Agent Systems & Data',
+    tagline: 'Multi-agent telecom dataset processing, query triage, and Airflow-orchestrated reporting.',
+    category: 'individual',
+    categoryLabel: 'Individual Project',
     period: 'March 2026',
     featured: false,
     technologies: [
@@ -123,40 +173,18 @@ export const projectsData: ProjectItem[] = [
       'LLMs',
       'Workflow Automation'
     ],
-    summary: 'A multi-agent customer query resolution and billing intelligence system designed to process complex telecom datasets, triage customer issues, and automate billing dispute reporting.',
+    summary: 'A multi-agent customer query resolution and billing intelligence system designed to process telecom datasets, support customer issue triage, and automate reporting workflows.',
     bullets: [
-      'Developed a CrewAI-based multi-agent system to process telecom customer, billing, and network datasets, enabling intelligent customer query resolution and operational insights.',
-      'Designed Apache Airflow DAGs for workflow orchestration, execution tracing, automated notifications, and email-based reporting to improve process efficiency.'
-    ]
-  },
-  {
-    id: 'payroll-management-system',
-    title: 'Cloud-Hosted Payroll Management System',
-    tagline: 'Normalized relational database architecture on AWS RDS for automated salary computations and reporting.',
-    category: 'data-engineering',
-    categoryLabel: 'Data Engineering & Cloud',
-    period: 'Sep 2025',
-    featured: false,
-    technologies: [
-      'AWS RDS',
-      'SQL',
-      'Database Modeling',
-      'Python',
-      'Data Integrity',
-      'ETL'
-    ],
-    summary: 'A cloud-hosted payroll database system engineered to automate complex salary deductions, employee record lifecycle management, and tax compliance reporting.',
-    bullets: [
-      'Developed a cloud-hosted payroll database on AWS RDS to automate salary calculations, employee record management, and reporting workflows.',
-      'Designed normalized database schemas and optimized SQL queries to ensure secure, scalable, and accurate payroll processing.'
+      'Developed a CrewAI-based multi-agent workflow to process telecom customer, billing, and network datasets for query resolution support.',
+      'Designed Apache Airflow DAGs for workflow orchestration, execution tracing, automated notifications, and reporting.'
     ]
   },
   {
     id: 'floral-mapping-system',
     title: 'Floral Mapping & Botanical Exploration System',
-    tagline: 'Geospatial web application connecting botanical taxonomy with interactive Google Maps exploration.',
-    category: 'full-stack',
-    categoryLabel: 'Full-Stack & Geospatial',
+    tagline: 'Interactive botanical mapping portal connecting medicinal plant information with geospatial exploration.',
+    category: 'academic',
+    categoryLabel: 'Academic Project',
     period: 'Academic Project',
     featured: false,
     technologies: [
@@ -164,13 +192,12 @@ export const projectsData: ProjectItem[] = [
       'Python',
       'Google Maps API',
       'Geospatial Data',
-      'HTML/CSS',
-      'SQLite'
+      'HTML/CSS'
     ],
-    summary: 'An interactive botanical mapping portal enabling researchers and students to discover, map, and document regional medicinal plants using geospatial visualization.',
+    summary: 'An interactive botanical mapping application connecting medicinal plant information with geospatial exploration.',
     bullets: [
-      'Engineered a location-based botanical mapping system integrating Google Maps API to catalog and visualize medicinal plants across regions.',
-      'Built Django backend routes and dynamic geospatial query filters to enable researchers to discover medicinal flora by territory and usage.'
+      'Built a web application integrating Django and the Google Maps API to explore medicinal plant locations.',
+      'Structured plant dataset information to support interactive map-based browsing and recommendations.'
     ]
   }
 ];

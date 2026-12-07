@@ -18,9 +18,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
         {/* Status pill */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs mb-6 flex-wrap">
           <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-          <span className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Prodapt AI & Data</span>
-          <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
-          <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium">Forward Deployed Engineer (FDE) Track</span>
+          <span className="text-[#191C1B] dark:text-[#F4F3ED] font-medium">Software Engineer at Prodapt</span>
           <span className="text-[#B8B3A4] dark:text-[#5E6862]">·</span>
           <span className="text-[#616763] dark:text-[#9BA49E]">{profileData.socials.location}</span>
         </div>
@@ -56,7 +54,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
             className="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-sm font-medium text-[#191C1B] dark:text-[#F4F3ED] hover:text-[#4E6B56] dark:hover:text-[#82A88D] bg-white dark:bg-[#1B1E1C] hover:bg-[#F5F3EC] dark:hover:bg-[#252A27] border border-[#E8E5DD] dark:border-[#2E3631] shadow-xs transition-all cursor-pointer group"
           >
             <Sparkles className="w-4 h-4 text-[#4E6B56] dark:text-[#6B8E75]" />
-            <span>Read Flagship Case Study</span>
+            <span>View Capstone Case Study</span>
             <ArrowUpRight className="w-3.5 h-3.5 text-[#828884] dark:text-[#737D76] group-hover:text-[#4E6B56] dark:group-hover:text-[#82A88D] transition-colors" />
           </button>
 
@@ -74,13 +72,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
           <div className="card-pop bg-white dark:bg-[#1B1E1C] p-5 rounded-xl border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs cursor-pointer group">
             <div className="flex items-center gap-2 text-[#4E6B56] dark:text-[#82A88D] mb-2">
               <Layers className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" />
-              <span className="text-xs uppercase tracking-wider font-semibold">Specialization</span>
+              <span className="text-xs uppercase tracking-wider font-semibold">Focus Areas</span>
             </div>
             <h4 className="font-semibold text-base text-[#191C1B] dark:text-[#F4F3ED] mb-1 group-hover:text-[#4E6B56] dark:group-hover:text-[#82A88D] transition-colors">
-              Forward Deployed AI & Agents
+              Generative AI, Agentic AI & Data Engineering
             </h4>
             <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed">
-              FDE immersion in enterprise AI solution architecture · Hands-on with LangGraph multi-agent systems, FAISS vector search, and Presidio PII guardrails.
+              Building practical software solutions while developing skills in AI workflows, backend engineering, and data-driven applications.
             </p>
           </div>
 
@@ -93,7 +91,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
               B.Tech CSE (IoT) · 8.99 CGPA
             </h4>
             <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed">
-              SRM Institute of Science & Tech · SPDC Scholar awarded by the Ministry of External Affairs, Government of India.
+              SRM Institute of Science & Technology · SPDC Scholar — Ministry of External Affairs, Government of India.
             </p>
           </div>
 
@@ -103,10 +101,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCaseStudy }) => 
               <span className="text-xs uppercase tracking-wider font-semibold">Credentials</span>
             </div>
             <h4 className="font-semibold text-base text-[#191C1B] dark:text-[#F4F3ED] mb-1 group-hover:text-[#4E6B56] dark:group-hover:text-[#82A88D] transition-colors">
-              9+ Verified Certifications
+              9+ Certifications
             </h4>
             <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed">
-              Certified across Databricks, Google Generative AI, Anthropic Claude, DeepLearning.AI, AWS, and IBM.
+              Credentials across Databricks, Google, Anthropic, DeepLearning.AI, AWS, IBM, and University of Minnesota.
             </p>
           </div>
 

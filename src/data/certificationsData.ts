@@ -88,25 +88,25 @@ export const awardsData: AwardItem[] = [
   {
     id: 'rising-rookie',
     title: 'Rising Rookie of the Month',
-    organization: 'Prodapt (AI & Data Practice)',
+    organization: 'Prodapt',
     year: 'September 2026',
-    description: 'Awarded Rising Rookie of the Month during full-time engineering tenure for high-velocity delivery, technical diligence in generative AI workflows, and enterprise database integrations.',
-    badge: 'Full-Time Recognition'
+    description: 'Recognized as Rising Rookie of the Month at Prodapt in September 2026 during full-time tenure as a Software Engineer.',
+    badge: 'Employee Recognition'
   },
   {
     id: 'spdc-scholarship',
-    title: 'SPDC Merit Scholarship (Government of India)',
-    organization: 'Ministry of External Affairs (MEA), Govt. of India',
+    title: 'SPDC Scholarship',
+    organization: 'Ministry of External Affairs, Government of India',
     year: '2022 – 2026',
-    description: 'Selected for the prestigious Scholarship Programme for Diaspora Children (SPDC), funding up to 80% undergraduate tuition at SRM IST. Awarded based on sustained top-tier academic scores across school grade reports for Indian diaspora students.',
-    badge: '80% Tuition Grant'
+    description: 'Recipient of the Scholarship Programme for Diaspora Children (SPDC), a Government of India merit scholarship supporting undergraduate studies at SRM Institute of Science and Technology.',
+    badge: 'Merit Scholarship'
   },
   {
     id: 'toastmasters-champion',
     title: 'Champion Evaluator',
-    organization: 'Toastmasters International — Saudi Arabia',
+    organization: 'Toastmasters International, Saudi Arabia',
     year: '2017',
-    description: 'Secured 1st place in the division speech evaluation championship at age 13, mastering analytical listening and articulate public presentation.',
-    badge: 'Communication Excellence'
+    description: 'Recognized as Champion Evaluator at Toastmasters International in Saudi Arabia in 2017.',
+    badge: 'Public Speaking'
   }
 ];

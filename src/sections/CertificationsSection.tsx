@@ -21,8 +21,8 @@ export const CertificationsSection: React.FC<CertificationsSectionProps> = ({ is
         <SectionHeader
           number="06"
           badge="Credentials & Recognition"
-          title="Industry certifications and recognized achievements."
-          subtitle="A verifiable portfolio of certifications across Generative AI, agentic systems, data analysis, and cloud architecture, accompanied by academic and professional honors."
+          title="Certifications, credentials, and recognition."
+          subtitle="A collection of certifications and learning credentials across AI, data analytics, cloud foundations, and software testing, alongside academic and workplace recognition."
           isActive={isActive}
         />
 
@@ -30,7 +30,7 @@ export const CertificationsSection: React.FC<CertificationsSectionProps> = ({ is
         <div className="mb-16">
           <h3 className="text-xs uppercase tracking-widest font-semibold text-[#191C1B] dark:text-[#F4F3ED] mb-6 flex items-center gap-2">
             <Award className="w-4 h-4 text-[#4E6B56] dark:text-[#6B8E75]" />
-            <span>Verified Industry Certifications ({certificationsData.length})</span>
+            <span>Certifications & Credentials ({certificationsData.length})</span>
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -61,7 +61,7 @@ export const CertificationsSection: React.FC<CertificationsSectionProps> = ({ is
 
                 <div className="pt-4 mt-3 border-t border-[#F0ECE1] dark:border-[#2E3631] flex items-center justify-between text-xs text-[#828884] dark:text-[#737D76]">
                   <span>Issued: {cert.issueDate}</span>
-                  <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium text-[11px] group-hover:underline">Verify on LinkedIn</span>
+                  <span className="text-[#4E6B56] dark:text-[#82A88D] font-medium text-[11px] group-hover:underline">View on LinkedIn</span>
                 </div>
               </a>
             ))}
@@ -72,14 +72,14 @@ export const CertificationsSection: React.FC<CertificationsSectionProps> = ({ is
         <div>
           <h3 className="text-xs uppercase tracking-widest font-semibold text-[#191C1B] dark:text-[#F4F3ED] mb-6 flex items-center gap-2">
             <Trophy className="w-4 h-4 text-[#C2843A] dark:text-[#E09F50]" />
-            <span>Honors & Key Recognitions</span>
+            <span>Recognition & Awards</span>
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {awardsData.map((award: AwardItem) => (
               <div
                 key={award.id}
-                className="card-pop-subtle bg-white dark:bg-[#1B1E1C] rounded-xl p-6 border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs flex flex-col justify-between group cursor-pointer"
+                className="card-pop-subtle bg-white dark:bg-[#1B1E1C] rounded-xl p-6 border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
@@ -106,7 +106,7 @@ export const CertificationsSection: React.FC<CertificationsSectionProps> = ({ is
 
                 <div className="pt-4 mt-4 border-t border-[#F0ECE1] dark:border-[#2E3631] flex items-center gap-1.5 text-xs text-[#4E6B56] dark:text-[#82A88D]">
                   <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                  <span>Verified milestone</span>
+                  <span>Confirmed milestone</span>
                 </div>
               </div>
             ))}

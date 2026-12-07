@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               {profileData.name}
             </span>
             <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium code-mono bg-[#EEF4F0] dark:bg-[#1A261E] text-[#3B5342] dark:text-[#82A88D] border border-[#C8D8CC] dark:border-[#354D3D]">
-              SWE · AI & Data
+              Software Engineer
             </span>
           </a>
 

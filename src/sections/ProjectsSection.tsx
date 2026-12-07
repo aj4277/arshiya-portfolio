@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { projectsData } from '../data/projectsData';
 import type { ProjectItem } from '../types/portfolio';
-import { Sparkles, Layers, ArrowUpRight, Cpu, Database, Map } from 'lucide-react';
+import { Sparkles, Layers, ArrowUpRight, Cpu, Briefcase, Map } from 'lucide-react';
 
 interface ProjectsSectionProps {
   onSelectProject: (project: ProjectItem) => void;
@@ -19,9 +19,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
 
   const getProjectIcon = (category: string) => {
     switch (category) {
-      case 'ai-agents': return <Cpu className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
-      case 'data-engineering': return <Database className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
-      case 'full-stack': return <Map className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
+      case 'professional': return <Briefcase className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
+      case 'individual': return <Cpu className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
+      case 'academic': return <Map className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
       default: return <Layers className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />;
     }
   };
@@ -39,8 +39,8 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
           <SectionHeader
             number="04"
             badge="Project Portfolio"
-            title="Intelligent applications built with agents and data."
-            subtitle="Featuring an independently developed multi-agent recruitment platform, alongside telecom workflow automation and cloud database architectures."
+            title="Professional contributions and independent projects."
+            subtitle="Separating enterprise project contributions from independently developed training capstones, multi-agent systems, and academic work."
             isActive={isActive}
           />
 
@@ -48,9 +48,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
           <div className="inline-flex p-1 rounded-lg bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] self-start md:self-auto shrink-0 flex-wrap gap-1">
             {[
               { id: 'all', label: 'All Projects' },
-              { id: 'ai-agents', label: 'AI & Multi-Agent' },
-              { id: 'data-engineering', label: 'Data & Cloud' },
-              { id: 'full-stack', label: 'Full-Stack' }
+              { id: 'professional', label: 'Professional' },
+              { id: 'individual', label: 'Individual & Capstone' },
+              { id: 'academic', label: 'Academic' }
             ].map((cat) => (
               <button
                 key={cat.id}
@@ -83,7 +83,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                     <div className="flex items-center gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#4E6B56] dark:bg-[#6B8E75] text-white dark:text-[#121413]">
                         <Sparkles className="w-3.5 h-3.5" />
-                        Flagship Technical Showcase
+                        Featured Capstone Case Study
                       </span>
                       <span className="code-mono text-xs px-2.5 py-0.5 rounded bg-[#FAF9F5] dark:bg-[#222724] border border-[#E8E5DD] dark:border-[#2E3631] text-[#616763] dark:text-[#9BA49E]">
                         {project.period}
@@ -132,13 +132,13 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                   {/* Case Study Trigger Button */}
                   <div className="pt-4 border-t border-[#E8E5DD] dark:border-[#2E3631] flex flex-wrap items-center justify-between gap-4">
                     <span className="text-xs text-[#616763] dark:text-[#9BA49E]">
-                      Includes 8-stage state graph, FAISS vector search, and architecture breakdown.
+                      Developed during initial technical training (Feb – June 2026). Includes eight-stage workflow and architecture overview.
                     </span>
 
                     <button
                       type="button"
                       onClick={() => onSelectProject(project)}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-[#4E6B56] hover:bg-[#3B5342] dark:bg-[#6B8E75] dark:hover:bg-[#587961] shadow-xs transition-all cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium text-white dark:text-[#121413] bg-[#4E6B56] hover:bg-[#3B5342] dark:bg-[#6B8E75] dark:hover:bg-[#587961] shadow-xs transition-all cursor-pointer"
                     >
                       <span>Explore Case Study</span>
                       <ArrowUpRight className="w-4 h-4" />

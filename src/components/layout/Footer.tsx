@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
               {profileData.headline}
             </p>
             <p className="text-xs text-[#828884] dark:text-[#737D76] max-w-md">
-              Focusing on multi-agent architectures, enterprise GenAI systems, and robust data engineering.
+              Software Engineer exploring practical applications in Generative AI, Agentic AI, backend systems, and data engineering.
             </p>
           </div>
 

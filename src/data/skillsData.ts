@@ -3,7 +3,7 @@ import type { SkillCategory } from '../types/portfolio';
 export const skillsData: SkillCategory[] = [
   {
     title: 'Programming & Databases',
-    description: 'Core languages and relational data modeling used in application engineering and data pipelines.',
+    description: 'Core languages and relational databases used across application development and data tasks.',
     iconName: 'Code',
     skills: [
       { name: 'Python', tag: 'core' },
@@ -17,66 +17,70 @@ export const skillsData: SkillCategory[] = [
   },
   {
     title: 'Agentic AI & Orchestration',
-    description: 'Frameworks for multi-agent workflows, state graph machines, and LLM integrations.',
+    description: 'Frameworks and protocols explored in capstone projects and intensive FDE training.',
     iconName: 'Bot',
     skills: [
-      { name: 'LangGraph', tag: 'specialized' },
-      { name: 'LangChain', tag: 'specialized' },
-      { name: 'CrewAI', tag: 'specialized' },
+      { name: 'LangGraph', tag: 'core' },
+      { name: 'LangChain', tag: 'core' },
+      { name: 'CrewAI', tag: 'core' },
       { name: 'Generative AI Workflows', tag: 'core' },
       { name: 'Prompt Engineering', tag: 'core' },
-      { name: 'Multi-Agent Systems', tag: 'specialized' }
+      { name: 'Multi-Agent Systems', tag: 'core' },
+      { name: 'MCP', tag: 'exploring' },
+      { name: 'A2A', tag: 'exploring' }
     ]
   },
   {
     title: 'AI Techniques & Vector Search',
-    description: 'Retrieval Augmented Generation (RAG), vector similarity search, and machine learning.',
+    description: 'Retrieval-augmented generation, vector indexing, and machine learning foundations.',
     iconName: 'Brain',
     skills: [
-      { name: 'RAG Architecture', tag: 'core' },
-      { name: 'FAISS Vector Search', tag: 'specialized' },
+      { name: 'Retrieval-Augmented Generation (RAG)', tag: 'core' },
+      { name: 'FAISS Vector Search', tag: 'core' },
       { name: 'Sentence Embeddings', tag: 'core' },
-      { name: 'Scikit-Learn', tag: 'core' },
+      { name: 'Scikit-learn', tag: 'core' },
       { name: 'Random Forest', tag: 'core' },
-      { name: 'Natural Language Processing (NLP)', tag: 'core' }
+      { name: 'Natural Language Processing', tag: 'core' }
     ]
   },
   {
-    title: 'Data Engineering & Pipelines',
-    description: 'ETL orchestration, workflow tracing, and high-performance data transformations.',
+    title: 'Data Engineering',
+    description: 'Data modelling, pipeline workflows, and tabular data preparation tools.',
     iconName: 'Database',
     skills: [
-      { name: 'Apache Airflow', tag: 'specialized' },
-      { name: 'Data Modeling', tag: 'core' },
+      { name: 'Apache Airflow', tag: 'core' },
+      { name: 'Data Modelling', tag: 'core' },
       { name: 'ETL Concepts', tag: 'core' },
       { name: 'Data Pipelines', tag: 'core' },
-      { name: 'Pandas & NumPy', tag: 'core' },
+      { name: 'Pandas', tag: 'core' },
+      { name: 'NumPy', tag: 'core' },
       { name: 'Apache SeaTunnel', tag: 'exploring' }
     ]
   },
   {
-    title: 'Cloud & Backend Systems',
-    description: 'API development, cloud hosting, and secure data privacy integrations.',
+    title: 'Cloud & Backend',
+    description: 'Backend APIs, privacy-aware text processing, and cloud learning foundations.',
     iconName: 'Server',
     skills: [
       { name: 'FastAPI', tag: 'core' },
-      { name: 'AWS (RDS, S3, Cloud)', tag: 'core' },
+      { name: 'AWS', tag: 'exploring' },
       { name: 'REST APIs', tag: 'core' },
-      { name: 'Microsoft Presidio (PII Masking)', tag: 'specialized' },
+      { name: 'Microsoft Presidio', tag: 'core' },
       { name: 'Django', tag: 'core' },
-      { name: 'Shell Scripting', tag: 'core' }
+      { name: 'Shell Scripting', tag: 'exploring' }
     ]
   },
   {
-    title: 'Frontend & Modern Tools',
-    description: 'Interactive UI components, state management, and modern development tooling.',
+    title: 'Frontend & Tools',
+    description: 'Modern frontend interfaces, version control, API testing, and test automation tools.',
     iconName: 'Layout',
     skills: [
       { name: 'React', tag: 'core' },
       { name: 'Tailwind CSS', tag: 'core' },
       { name: 'Vite', tag: 'core' },
       { name: 'Git & GitHub', tag: 'core' },
-      { name: 'VS Code & Postman', tag: 'core' },
+      { name: 'VS Code', tag: 'core' },
+      { name: 'Postman', tag: 'core' },
       { name: 'pytest', tag: 'core' }
     ]
   }

@@ -33,8 +33,8 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ isActive = false }
         <SectionHeader
           number="05"
           badge="Technical Skills"
-          title="Practical skills built on engineering practice."
-          subtitle="Grouped by functional domain and verified through hands-on project implementations and enterprise workflows — free of arbitrary percentage bars."
+          title="Technologies applied across projects, training, and work."
+          subtitle="Grouped by technical area to reflect hands-on project and workplace exposure alongside areas I am currently exploring — without arbitrary skill bars."
           isActive={isActive}
         />
 
@@ -42,19 +42,15 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ isActive = false }
         <div className="flex flex-wrap items-center gap-4 p-3.5 mb-8 rounded-xl bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] text-xs text-[#616763] dark:text-[#9BA49E] shadow-2xs">
           <div className="flex items-center gap-1.5 font-medium text-[#191C1B] dark:text-[#F4F3ED]">
             <CheckCircle className="w-4 h-4 text-[#4E6B56] dark:text-[#6B8E75]" />
-            <span>Honest Skill Categorization:</span>
+            <span>Skill Categorisation:</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-[#4E6B56] dark:bg-[#6B8E75]" />
-            <span>Core (Production & Capstone use)</span>
+            <span>Hands-on Experience (Work, Capstone & Projects)</span>
           </div>
           <div className="flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#C2843A] dark:bg-[#E09F50]" />
-            <span>Specialized (Agentic, Vector & Guardrails)</span>
-          </div>
-          <div className="flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#828884] dark:text-[#737D76]" />
-            <span>Exploring & Expanding</span>
+            <span className="w-2 h-2 rounded-full bg-[#828884] dark:bg-[#737D76]" />
+            <span>Currently Exploring & Training Exposure</span>
           </div>
         </div>
 
@@ -63,7 +59,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ isActive = false }
           {skillsData.map((category: SkillCategory) => (
             <div
               key={category.title}
-              className="card-pop-subtle bg-white dark:bg-[#1B1E1C] rounded-xl p-6 border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs flex flex-col justify-between group cursor-pointer"
+              className="card-pop-subtle bg-white dark:bg-[#1B1E1C] rounded-xl p-6 border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center gap-3 mb-3">
@@ -85,12 +81,10 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ isActive = false }
               {/* Skill Badges */}
               <div className="flex flex-wrap gap-2 pt-4 border-t border-[#F0ECE1] dark:border-[#2E3631]">
                 {category.skills.map((skill: SkillItem) => {
-                  let badgeColor = 'bg-[#FAF9F5] dark:bg-[#161917] text-[#191C1B] dark:text-[#F4F3ED] border-[#E8E5DD] dark:border-[#2E3631]';
-                  if (skill.tag === 'specialized') {
-                    badgeColor = 'bg-[#EEF4F0] dark:bg-[#1A261E] text-[#3B5342] dark:text-[#82A88D] border-[#C8D8CC] dark:border-[#354D3D] font-medium';
-                  } else if (skill.tag === 'exploring') {
-                    badgeColor = 'bg-[#FAF9F5] dark:bg-[#161917] text-[#828884] dark:text-[#737D76] border-[#E8E5DD] dark:border-[#2E3631] border-dashed';
-                  }
+                  const isExploring = skill.tag === 'exploring';
+                  const badgeColor = isExploring
+                    ? 'bg-[#FAF9F5] dark:bg-[#161917] text-[#828884] dark:text-[#737D76] border-[#E8E5DD] dark:border-[#2E3631] border-dashed'
+                    : 'bg-[#EEF4F0]/60 dark:bg-[#1A261E]/70 text-[#191C1B] dark:text-[#F4F3ED] border-[#C8D8CC] dark:border-[#354D3D]';
 
                   return (
                     <span

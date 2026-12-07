@@ -30,7 +30,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isActive = false }) 
           number="01"
           badge="Background & Philosophy"
           title="Curious problem solver, grounded in engineering and data."
-          subtitle="Combining strong computer science fundamentals with hands-on practice in Generative AI, agentic systems, and backend development."
+          subtitle="Combining computer science fundamentals with hands-on software engineering, database work, and AI-driven projects."
           isActive={isActive}
         />
 
@@ -53,7 +53,11 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isActive = false }) 
                 {profileData.strengths.map((item: { title: string; description: string }, idx: number) => (
                   <div
                     key={idx}
-                    className="card-pop-subtle p-4 rounded-xl bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs"
+                    className={`card-pop-subtle p-4 rounded-xl bg-white dark:bg-[#1B1E1C] border border-[#E8E5DD] dark:border-[#2E3631] shadow-2xs ${
+                      idx === profileData.strengths.length - 1 && profileData.strengths.length % 2 === 1
+                        ? 'sm:col-span-2'
+                        : ''
+                    }`}
                   >
                     <div className="flex items-center gap-2 mb-1.5 text-[#4E6B56] dark:text-[#82A88D]">
                       <Check className="w-4 h-4 shrink-0 font-bold" />
@@ -80,10 +84,6 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isActive = false }) 
                 <div className="flex justify-between py-1.5 border-b border-[#F0ECE1] dark:border-[#2E3631]">
                   <dt className="text-[#616763] dark:text-[#9BA49E]">Role</dt>
                   <dd className="font-medium text-[#191C1B] dark:text-[#F4F3ED]">Software Engineer</dd>
-                </div>
-                <div className="flex justify-between py-1.5 border-b border-[#F0ECE1] dark:border-[#2E3631]">
-                  <dt className="text-[#616763] dark:text-[#9BA49E]">Practice</dt>
-                  <dd className="font-medium text-[#191C1B] dark:text-[#F4F3ED]">AI & Data</dd>
                 </div>
                 <div className="flex justify-between py-1.5 border-b border-[#F0ECE1] dark:border-[#2E3631]">
                   <dt className="text-[#616763] dark:text-[#9BA49E]">Employer</dt>

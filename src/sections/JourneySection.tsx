@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { journeyData } from '../data/journeyData';
 import type { JourneyMilestone } from '../types/portfolio';
-import { Briefcase, GraduationCap, MapPin, CheckCircle2 } from 'lucide-react';
+import { Briefcase, GraduationCap, MapPin, CheckCircle2, Sparkles } from 'lucide-react';
 
 interface JourneySectionProps {
   isActive?: boolean;
@@ -30,7 +30,7 @@ export const JourneySection: React.FC<JourneySectionProps> = ({ isActive = false
             number="02"
             badge="Timeline"
             title="A structured journey from school to software engineer."
-            subtitle="From schooling in Saudi Arabia to distinction in computer science and engineering at SRM IST, followed by enterprise AI and data engineering at Prodapt."
+            subtitle="From schooling in Saudi Arabia and computer science studies at SRM IST to foundational technical training and full-time software engineering at Prodapt."
             isActive={isActive}
           />
 
@@ -133,6 +133,38 @@ export const JourneySection: React.FC<JourneySectionProps> = ({ isActive = false
                           <span>{highlight}</span>
                         </div>
                       ))}
+                    </div>
+                  )}
+
+                  {/* Visually Nested Professional Development Subsection */}
+                  {milestone.nestedDevelopment && (
+                    <div className="mt-5 p-4 sm:p-5 rounded-lg bg-[#FAF9F5] dark:bg-[#161917] border border-[#C8D8CC] dark:border-[#354D3D]">
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <div className="flex items-center gap-2">
+                          <Sparkles className="w-4 h-4 text-[#4E6B56] dark:text-[#82A88D] shrink-0" />
+                          <h4 className="font-semibold text-sm text-[#191C1B] dark:text-[#F4F3ED]">
+                            {milestone.nestedDevelopment.title}
+                          </h4>
+                        </div>
+                        <span className="code-mono text-[11px] font-medium px-2 py-0.5 rounded bg-white dark:bg-[#1B1E1C] text-[#4E6B56] dark:text-[#82A88D] border border-[#E8E5DD] dark:border-[#2E3631]">
+                          {milestone.nestedDevelopment.period}
+                        </span>
+                      </div>
+
+                      <p className="text-xs text-[#616763] dark:text-[#9BA49E] leading-relaxed mb-3">
+                        {milestone.nestedDevelopment.description}
+                      </p>
+
+                      <div className="flex flex-wrap gap-1.5">
+                        {milestone.nestedDevelopment.topics.map((topic: string) => (
+                          <span
+                            key={topic}
+                            className="code-mono text-[11px] px-2 py-0.5 rounded bg-white dark:bg-[#1B1E1C] text-[#3B5342] dark:text-[#82A88D] border border-[#E8E5DD] dark:border-[#2E3631]"
+                          >
+                            {topic}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   )}
 

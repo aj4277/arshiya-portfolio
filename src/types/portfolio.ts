@@ -24,6 +24,13 @@ export interface ProfileData {
   socials: SocialLinks;
 }
 
+export interface NestedDevelopment {
+  title: string;
+  period: string;
+  description: string;
+  topics: string[];
+}
+
 export interface JourneyMilestone {
   id: string;
   period: string;
@@ -32,15 +39,17 @@ export interface JourneyMilestone {
   location: string;
   description: string;
   highlights?: string[];
+  nestedDevelopment?: NestedDevelopment;
   badge?: string;
   category: 'education' | 'career';
 }
 
 export interface ExperienceContribution {
   title: string;
+  subtitle?: string;
   summary: string;
+  bullets?: string[];
   skills: string[];
-  safeScopeNotes?: string;
 }
 
 export interface ExperienceItem {
@@ -50,10 +59,8 @@ export interface ExperienceItem {
   location: string;
   period: string;
   type: string;
-  team: string;
   overview: string;
   contributions: ExperienceContribution[];
-  confidentialityNote?: string;
 }
 
 export interface WorkflowStage {
@@ -82,7 +89,7 @@ export interface ProjectItem {
   id: string;
   title: string;
   tagline: string;
-  category: 'ai-agents' | 'data-engineering' | 'full-stack';
+  category: 'professional' | 'individual' | 'academic';
   categoryLabel: string;
   period: string;
   featured?: boolean;
@@ -96,7 +103,7 @@ export interface ProjectItem {
 
 export interface SkillItem {
   name: string;
-  tag?: 'core' | 'exploring' | 'specialized';
+  tag?: 'core' | 'exploring';
 }
 
 export interface SkillCategory {

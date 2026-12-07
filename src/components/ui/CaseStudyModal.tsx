@@ -53,7 +53,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
         <div className="sticky top-0 bg-white/95 dark:bg-[#161917]/95 backdrop-blur-md px-6 py-4 border-b border-[#E8E5DD] dark:border-[#2E3631] flex items-center justify-between z-20">
           <div>
             <span className="code-mono text-xs font-semibold uppercase tracking-wider text-[#4E6B56] dark:text-[#82A88D] bg-[#4E6B56]/10 dark:bg-[#6B8E75]/15 px-2 py-0.5 rounded">
-              Engineering Deep-Dive Case Study
+              Capstone Case Study
             </span>
             <h3 className="editorial-serif text-xl md:text-2xl font-medium text-[#191C1B] dark:text-[#F4F3ED] mt-1">
               {project.title}
@@ -74,13 +74,10 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Metadata pill row */}
           <div className="flex flex-wrap items-center gap-3 text-xs">
             <span className="px-3 py-1 rounded-full bg-[#FAF9F5] dark:bg-[#222724] border border-[#E8E5DD] dark:border-[#2E3631] text-[#616763] dark:text-[#9BA49E]">
-              Period: <strong className="text-[#191C1B] dark:text-[#F4F3ED]">{project.period}</strong>
+              Training Period: <strong className="text-[#191C1B] dark:text-[#F4F3ED]">{project.period}</strong>
             </span>
             <span className="px-3 py-1 rounded-full bg-[#EEF4F0] dark:bg-[#1A261E] border border-[#C8D8CC] dark:border-[#354D3D] text-[#3B5342] dark:text-[#82A88D]">
-              Ownership: <strong>Individually Developed Capstone</strong>
-            </span>
-            <span className="px-3 py-1 rounded-full bg-[#FEF7EE] dark:bg-[#2A2118] border border-[#F6E0C2] dark:border-[#4A3828] text-[#B86B1E] dark:text-[#E09F50]">
-              Scale: <strong>2,400+ Candidate Resumes</strong>
+              Type: <strong>Individual Training Capstone</strong>
             </span>
           </div>
 
@@ -98,7 +95,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           <section className="bg-[#FAF9F5] dark:bg-[#1C201E] border-l-4 border-[#4E6B56] dark:border-[#6B8E75] p-4 rounded-r-lg">
             <div className="flex items-center gap-2 mb-1.5 text-[#4E6B56] dark:text-[#82A88D]">
               <Info className="w-4 h-4" />
-              <h5 className="font-semibold text-sm uppercase tracking-wider">The Challenge</h5>
+              <h5 className="font-semibold text-sm uppercase tracking-wider">Problem Addressed</h5>
             </div>
             <p className="text-sm text-[#454B46] dark:text-[#B0B8B2] leading-relaxed">
               {caseStudy.problemStatement}
@@ -110,10 +107,10 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             <section>
               <div className="mb-2">
                 <h4 className="text-xs uppercase tracking-widest font-semibold text-[#616763] dark:text-[#9BA49E]">
-                  Agentic Execution Architecture
+                  Eight-Stage Workflow Architecture
                 </h4>
                 <p className="text-sm text-[#616763] dark:text-[#9BA49E] mt-1">
-                  Click through each stage to inspect the state transformations and logic rules applied to candidate profiles.
+                  Click through each stage to inspect the workflow steps and evaluation logic.
                 </p>
               </div>
               <LangGraphWorkflow stages={caseStudy.workflowStages} />
@@ -123,7 +120,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* System Architecture Diagram */}
           <section>
             <h4 className="text-xs uppercase tracking-widest font-semibold text-[#616763] dark:text-[#9BA49E] mb-2">
-              Full-Stack Architecture & Data Flow
+              Application Architecture & Data Flow
             </h4>
             <ArchitectureMap />
           </section>
@@ -134,7 +131,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
               <div className="flex items-center gap-2 mb-3 text-[#191C1B] dark:text-[#F4F3ED]">
                 <Cpu className="w-5 h-5 text-[#4E6B56] dark:text-[#6B8E75]" />
                 <h4 className="font-semibold text-base">
-                  Machine Learning Prediction Layer
+                  Machine Learning Component
                 </h4>
               </div>
               <div className="code-mono text-xs text-[#4E6B56] dark:text-[#82A88D] bg-[#EEF4F0] dark:bg-[#1A261E] px-3 py-1.5 rounded inline-block mb-3 font-medium">
@@ -148,7 +145,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
               <div className="bg-[#FEF7EE] dark:bg-[#2A2118] border border-[#F6E0C2] dark:border-[#4A3828] rounded-lg p-3.5 flex items-start gap-3 text-xs md:text-sm text-[#874A0F] dark:text-[#F2B56F]">
                 <ShieldAlert className="w-5 h-5 shrink-0 text-[#C2843A] dark:text-[#E09F50] mt-0.5" />
                 <div>
-                  <strong className="font-semibold block mb-0.5">Responsible AI & Transparency Policy:</strong>
+                  <strong className="font-semibold block mb-0.5">Responsible Use & Limitations:</strong>
                   {caseStudy.mlComponent.disclaimer}
                 </div>
               </div>
@@ -158,7 +155,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Key Capabilities */}
           <section>
             <h4 className="text-xs uppercase tracking-widest font-semibold text-[#616763] dark:text-[#9BA49E] mb-3">
-              Application Capabilities
+              Key Capabilities
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {caseStudy.keyCapabilities.map((cap, idx) => (
@@ -176,7 +173,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Key Learnings */}
           <section className="border-t border-[#E8E5DD] dark:border-[#2E3631] pt-6">
             <h4 className="text-xs uppercase tracking-widest font-semibold text-[#616763] dark:text-[#9BA49E] mb-3">
-              Key Engineering Takeaways
+              Key Learnings
             </h4>
             <ul className="space-y-2 text-sm text-[#454B46] dark:text-[#B0B8B2]">
               {caseStudy.learnings.map((learning, idx) => (
@@ -191,7 +188,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Tech Stack tags */}
           <section className="border-t border-[#E8E5DD] dark:border-[#2E3631] pt-6">
             <h4 className="text-xs uppercase tracking-widest font-semibold text-[#616763] dark:text-[#9BA49E] mb-3">
-              Complete Tech Stack
+              Technology Stack
             </h4>
             <div className="flex flex-wrap gap-2">
               {project.technologies.map(tech => (
@@ -210,7 +207,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
         <div className="sticky bottom-0 bg-white/95 dark:bg-[#161917]/95 backdrop-blur-md px-6 py-4 border-t border-[#E8E5DD] dark:border-[#2E3631] flex items-center justify-between text-xs text-[#616763] dark:text-[#9BA49E]">
           <span className="flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-[#4E6B56] dark:text-[#6B8E75]" />
-            Presented as an individual capstone project
+            Individual capstone project (Feb – June 2026)
           </span>
           <button
             type="button"

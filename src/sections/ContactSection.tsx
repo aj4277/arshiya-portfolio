@@ -134,10 +134,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ isActive = false
                 Collaboration Interests
               </h4>
               <ul className="text-xs sm:text-sm text-[#616763] dark:text-[#9BA49E] space-y-2">
-                <li>• Multi-agent system orchestration (LangGraph, CrewAI)</li>
-                <li>• Generative AI & privacy-preserving workflows</li>
-                <li>• Relational & distributed data engineering pipelines</li>
-                <li>• Open-source contributions & technical writing</li>
+                <li>• Generative AI and Agentic AI</li>
+                <li>• AI-powered application development</li>
+                <li>• Backend engineering and APIs</li>
+                <li>• Databases and data engineering</li>
+                <li>• Intelligent workflow automation</li>
               </ul>
             </div>
           </div>
